@@ -18,11 +18,9 @@ Feel free to reach out if you have questions or are interested in collaborating!
 
 ## 📂 Portfolio Samples
 
-### [User Guides]([https://github.com/username/tech-writing-portfolio/tree/main/User-Guides](https://protect.checkpoint.com/v2/r01/___https://github.com/username/tech-writing-portfolio/tree/main/User-Guides___.YzJ1OnF1ZXN0Z2xvYmFsOmM6bzphM2MzOWNkYmQzOTNkMWYwNWJjYjBmNTJmZGU5MDA3OTo3Ojk5ZjM6ZmFkN2JmNmQwNTcxNDIxZmU0MDQ2ODFkOWI1NTJjM2QzNTg2NjIyNzZjODQ0NTBjNmFkNGIwZjNmYjk4ZWRiYTpoOlQ6Tg))
-- **[User Guide] (https://github.com/ashartp/Gmail---user-guide.wiki.git)  
-  *Overview*: Step-by-step guide on sending email through Gmail app. 
-  *Tools Used*: Markdown 
-  *Audience*: End-users and IT support.
+### [User Guides]
+- **[User Guide]** (https://github.com/ashartp/Gmail---user-guide.wiki.git)  
+  *Overview*: Step-by-step guide on sending email through Gmail app.
 
 ---
 
