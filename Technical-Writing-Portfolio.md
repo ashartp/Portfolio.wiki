@@ -17,7 +17,6 @@ Feel free to reach out if you have questions or are interested in collaborating!
 ---
 
 ## 📂 Portfolio Samples
-
 ### [User Guides]
 - **[User Guide]**: (https://github.com/ashartp/Gmail---user-guide.wiki.git)  
   *Overview*: Step-by-step guide on sending email through Gmail app.
