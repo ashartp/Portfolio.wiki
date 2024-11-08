@@ -20,7 +20,7 @@ I'm a technical writer with one year of experience in creating clear, concise do
 * Created and updated operations and maintenance manuals as per company standards and style guide.
 * Collaborated with SMEs for making the document clearer and effective.
 * Reviewed documents which created by other writers for grammatical errors and consistency.
-* Followed Document Development Life Cycle (DDLC) for timely completion and updating the document. 
+* Followed Document Development Life Cycle (DDLC) for timely completion and update of the document. 
 
 #### Technical Writing Intern
 ##### Information Developers Foundation (June 2023 - Dec 2023)
