@@ -20,10 +20,18 @@ I'm a technical writer with one year of experience in creating clear, concise do
 * Created and updated operations and maintenance manuals as per company standards and style guide.
 * Collaborated with SMEs for making the document clearer and effective.
 * Reviewed documents which created by other writers for grammatical errors and consistency.
-* 
+* Followed Document Development Life Cycle (DDLC) for timely completion and updating the document. 
+
+#### Technical Writing Intern
+##### Information Developers Foundation (June 2023 - Dec 2023)
+* Mastered the principles of clear and concise writing, and document design for user manuals, quick start guides and release notes.
+* Created structured document using DITA xml (FrameMaker)
+* Knowledge on Software Development Life Cycle (SDLC) and Content Management System (CMS). 
+* Developed skills in creating API documents with JSON using postman.
+
 ## 📂 Portfolio Samples
 ### [User Guides]
-- **[User Guide]**: (https://github.com/ashartp/Gmail---user-guide.wiki.git)  
+- **[User Guide]**: (https://github.com/ashartp/Gmail---user-guide/wiki)  
   *Overview*: Step-by-step guide on sending email through Gmail app.
 
 ---
