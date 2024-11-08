@@ -1,21 +1,26 @@
-Welcome to my technical writing portfolio! Here, you'll find a selection of my work, including API documentation, user guides, and blog posts. These samples showcase my expertise in making complex topics understandable and user-friendly.
+Welcome to my technical writing portfolio! Here, you'll find a selection of my work, experience, including API documentation and user guides. These samples showcase my expertise in making complex topics understandable and user-friendly.
 
 ---
 
 ## 📌 About Me
-I'm a technical writer with a strong background in [mention any relevant areas like software, data analytics, cloud computing, etc.]. I specialize in creating clear, concise documentation that helps users and developers work more efficiently.
+I'm a technical writer with one year of experience in creating clear, concise documentation that helps users and developers work more efficiently.
 
 **Skills:**
 - Technical Documentation
 - API Documentation
 - User Guides & Manuals
 - Markdown, HTML, and XML
-- Tools: Framemaker, DITA, Confluence, Git, SnagIt, Draw.io
-
-Feel free to reach out if you have questions or are interested in collaborating!
+- Tools: Framemaker, DITA, Confluence, Git, SnagIt, Draw.io, Postman
 
 ---
+## Professional Experience
 
+#### Technical Writer
+##### Quest Global (December 2023 - Present)
+* Created and updated operations and maintenance manuals as per company standards and style guide.
+* Collaborated with SMEs for making the document clearer and effective.
+* Reviewed documents which created by other writers for grammatical errors and consistency.
+* 
 ## 📂 Portfolio Samples
 ### [User Guides]
 - **[User Guide]**: (https://github.com/ashartp/Gmail---user-guide.wiki.git)  
