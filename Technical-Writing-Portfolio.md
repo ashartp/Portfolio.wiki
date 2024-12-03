@@ -9,8 +9,8 @@ I'm a technical writer with one year of experience in creating clear, concise do
 - Technical Documentation
 - API Documentation
 - User Guides & Manuals
-- Markdown, HTML, and XML
-- Tools: Framemaker, DITA, Confluence, Git, SnagIt, Draw.io, Postman
+- Markdown, HTML, JSON and XML
+- Tools: Framemaker, Confluence, Github, SnagIt, Draw.io, Postman
 
 ---
 ## Professional Experience
